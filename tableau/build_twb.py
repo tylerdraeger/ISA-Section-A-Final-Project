@@ -570,7 +570,7 @@ NL = "<run>Æ&#10;</run>"
 title_runs = [
     r("Retail REITs: Who Is Winning, and Does It Show Up in the Stock?", 22, True, "#1f3b57"), NL, NL,
     r("ISA 401 Final Project  |  Fall 2026  |  Section A  |  " + TEAM, 15, True), NL,
-    r("Tyler Draeger  &  Kenneth Kelly", 15), NL, NL,
+    r("Tyler Draeger, Kenneth Kelly  &  Jesse Rosner", 15), NL, NL,
     r("The question", 16, True, "#1f3b57"), NL,
     r("Among the 24 publicly traded U.S. retail REITs, are shopping center owners doing better than malls and "
       "net-lease REITs on occupancy and rent growth, and does that show up in stock returns and valuations, "
