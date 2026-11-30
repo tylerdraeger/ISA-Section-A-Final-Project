@@ -16,7 +16,7 @@ ISA 401 Final Project, Fall 2026, Team 15, Section A
 |---|---|---|
 | Tyler Draeger | Data collection and cleaning in R (web scraping, APIs, LLM extraction) and the Tableau dashboard | https://tylerdraeger.github.io/portfolio/#retail-reits |
 | Kenneth Kelly | Checking the data and results against the sources, and testing that the R pipeline re-runs | https://kelley62-eng.github.io/portfolio/#retail-reits |
-| Jesse Rosner | Reviewing the Tableau dashboard and story, and checking the charts against the data | [ ] |
+| Jesse Rosner | Reviewing the Tableau dashboard and story, and checking the charts against the data | https://jarosner10.github.io/portfolio/ |
 
 Each member adds this project to their own portfolio site, in their own words, with a link
 back to this repository and the dashboard, and updates the Skills section of their portfolio
