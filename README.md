@@ -7,7 +7,7 @@ ISA 401 Final Project, Fall 2026, Team 15, Section A
 | Item | Link |
 |---|---|
 | Dashboard (Tableau Public) | https://public.tableau.com/app/profile/tyler.draeger/viz/retail_reit_story/RetailREITStory |
-| Recorded technical presentation (YouTube, unlisted) | [link] |
+| Recorded technical presentation (YouTube, unlisted) | https://youtu.be/WrDvAiTd8V8 |
 | This repository | https://github.com/tylerdraeger/ISA-Section-A-Final-Project |
 
 ## Team
