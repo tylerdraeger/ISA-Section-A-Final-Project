@@ -18,9 +18,7 @@ ISA 401 Final Project, Fall 2026, Team 15, Section A
 | Kenneth Kelly | Checking the data and results against the sources, and testing that the R pipeline re-runs | https://kelley62-eng.github.io/portfolio/#retail-reits |
 | Jesse Rosner | Reviewing the Tableau dashboard and story, and checking the charts against the data | https://jarosner10.github.io/portfolio/ |
 
-Each member adds this project to their own portfolio site, in their own words, with a link
-back to this repository and the dashboard, and updates the Skills section of their portfolio
-and of their `business_intelligence` README with skills they used in this project.
+
 
 ## The Question
 
